@@ -1,4 +1,4 @@
-## 開発環境
+## 開発環境の構築
 * [Renderデプロイ時の! Unable to load application: ArgumentError: Missing `secret_key_base` エラーの対処法](https://qiita.com/hamusan44/items/3ca795d41c7a1747a357)
 * [rails credentials:edit で No $EDITOR to open file in と出るときの対応](https://k-koh.hatenablog.com/entry/2020/08/17/084319)
 
