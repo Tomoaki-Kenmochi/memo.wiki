@@ -4,4 +4,6 @@
 ## Plugin
 ### contactForm7
 - [Contact Form 7のメール（2）に「安全でないメール設定が十分な防御策なく使われている」とエラー表示が出た時の修正方法](https://yamanashisyuukyaku.com/wordpress/contact-form-7-mail2-error/)
-- [Ggoogle reCAPTCHA(https://www.google.com/recaptcha/admin/)
+- [Ggoogle reCAPTCHA](https://www.google.com/recaptcha/admin/)
+- [承諾確認チェックボックス](https://contactform7.com/ja/acceptance-checkbox/)
+- [3分で出来る！WordPressのスパム対策｜Honeypot for Contact Form 7](https://abcom.jp/column/wordpress-hfcf7/)
