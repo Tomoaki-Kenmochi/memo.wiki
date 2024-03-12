@@ -1,1 +1,2 @@
 - [Ruby on Rails x docker 環境で development.log に謎の壊れた文字が出る時のたったひとつのcoolな答え](https://zenn.dev/junki555/articles/571d76310a9c9c)
+- [【Rails】Cannot render console from <IPアドレス>! の対処法【Docker】](https://qiita.com/P-man_Brown/items/b626bc430b324247ab16)
