@@ -13,4 +13,4 @@
 - [Remotework.jp](https://github.com/remote-jp/remote-in-japan/blob/main/README.md)
 
 ## platfprm
-https://yasslab.jp/ja/#top
+- [yasslab](https://yasslab.jp/ja/#top)
