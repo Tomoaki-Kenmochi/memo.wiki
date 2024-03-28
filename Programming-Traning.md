@@ -1,4 +1,5 @@
 ## Rails
+- [RailsGuide](https://github.com/yasslab/railsguides.jp)
 - [RailsGuide 寄付](https://github.com/sponsors/yasslab?success=true)
 
 ## general
@@ -9,7 +10,7 @@
 - [doorkeeper](https://www.doorkeeper.jp/events/recently_published)
 
 ## Remotework
-- [Remotework.jp](https://remotework.jp/ja/)
+- [Remotework.jp](https://github.com/remote-jp/remote-in-japan/blob/main/README.md)
 
 ## platfprm
 https://yasslab.jp/ja/#top
