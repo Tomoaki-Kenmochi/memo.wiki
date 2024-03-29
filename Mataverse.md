@@ -1,0 +1,4 @@
+- [VRで精神疾患患者の社会復帰を支援、大塚製薬とジョリーグッドが共同開発へ](https://xtech.nikkei.com/atcl/nxt/news/18/12109/)
+- [ジョリーグッドが大塚製薬と提携、VR活用のソーシャルスキルトレーニングを共同開発](https://moguravr.com/jollygood-otsuka-pharmaceutical-alliance/)
+- [デジタルヘルスVRのジョリーグッド、大塚製薬と業務提携　第1弾はVRで統合失調症患者の社会復帰を目指す](https://panora.tokyo/archives/42075)
+- [大塚製薬とジョリーグッド、統合失調症向けVR支援プログラム「FACEDUO（フェイスデュオ）」を提供開始](https://www.otsuka.co.jp/company/newsreleases/2022/20221010_1.html)
