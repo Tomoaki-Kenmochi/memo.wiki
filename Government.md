@@ -1,0 +1,2 @@
+- [Slackが中央省庁と自治体への売り込み強化、Teamsの牙城崩せるか](https://xtech.nikkei.com/atcl/nxt/column/18/00001/05027/?ST=nxt_thmkn_building)
+- [入札公告（ひきこもり支援従事者コミュニケーションツール活用事業一式）](https://www.mhlw.go.jp/stf/shinsei_boshu/choutatsujouhou/chotatu/j-gp-nyusatu/newpage_07507.html)
