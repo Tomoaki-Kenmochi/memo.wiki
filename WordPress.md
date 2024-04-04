@@ -12,3 +12,7 @@
 - [reCAPTCHA (v3)](https://contactform7.com/ja/recaptcha/)
 - [Cc、Bcc、その他のメールヘッダーを追加するには](https://contactform7.com/ja/adding-cc-bcc-and-other-mail-headers/)
 - [Akismet によるスパムフィルタリング](https://contactform7.com/ja/spam-filtering-with-akismet/)
+
+## Theme
+### Child
+- [WordPressの子テーマとは？作り方を解説【初心者必見】](https://www.webdeki.com/column/5501/)
