@@ -1,0 +1,2 @@
+- [GmailでCSSを反映させた下書きを生成する方法](https://qiita.com/sensuikan1973/items/766bec299077e158bb64)
+- [崩れないHTMLメールを作ろう](https://qiita.com/sensuikan1973/items/766bec299077e158bb64)
