@@ -1,2 +1,4 @@
 - [GmailでCSSを反映させた下書きを生成する方法](https://qiita.com/sensuikan1973/items/766bec299077e158bb64)
 - [崩れないHTMLメールを作ろう](https://qiita.com/sensuikan1973/items/766bec299077e158bb64)
+- [GASを使ってHTMLメールを作成する【GAS】【Googleスプレッドシート】](https://note.com/gas_keiri/n/ncd375aa5eb1a)
+- [Google Apps Scriptでレスポンシブメールを送ってみた【GAS】](https://officeforest.org/wp/2018/03/31/google-apps-script%E3%81%A7%E3%83%AC%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B7%E3%83%96%E3%83%A1%E3%83%BC%E3%83%AB%E3%82%92%E9%80%81%E3%81%A3%E3%81%A6%E3%81%BF%E3%81%9F/)
