@@ -8,3 +8,7 @@
 - [承諾確認チェックボックス](https://contactform7.com/ja/acceptance-checkbox/)
 - [3分で出来る！WordPressのスパム対策｜Honeypot for Contact Form 7](https://abcom.jp/column/wordpress-hfcf7/)
 - [フォームの自動補完](https://contactform7.com/ja/form-autocompletion/)
+- [安全でないメール設定が十分な防御策なく使われている。](https://contactform7.com/ja/configuration-errors/unsafe-email-without-protection/)
+- [reCAPTCHA (v3)](https://contactform7.com/ja/recaptcha/)
+- [Cc、Bcc、その他のメールヘッダーを追加するには](https://contactform7.com/ja/adding-cc-bcc-and-other-mail-headers/)
+- [Akismet によるスパムフィルタリング](https://contactform7.com/ja/spam-filtering-with-akismet/)
