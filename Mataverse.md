@@ -2,3 +2,7 @@
 - [ジョリーグッドが大塚製薬と提携、VR活用のソーシャルスキルトレーニングを共同開発](https://moguravr.com/jollygood-otsuka-pharmaceutical-alliance/)
 - [デジタルヘルスVRのジョリーグッド、大塚製薬と業務提携　第1弾はVRで統合失調症患者の社会復帰を目指す](https://panora.tokyo/archives/42075)
 - [大塚製薬とジョリーグッド、統合失調症向けVR支援プログラム「FACEDUO（フェイスデュオ）」を提供開始](https://www.otsuka.co.jp/company/newsreleases/2022/20221010_1.html)
+- [What you need to know about the future of Mozilla Hubs](https://hubs.mozilla.com/labs/sunset/)
+- [Hubs Cloud Community Edition Is Here!](https://hubs.mozilla.com/labs/welcoming-community-edition/)
+- [community-edition](https://github.com/mozilla/hubs-cloud/tree/feature/ce/community-edition)
+- [Community Edition Case Study: Quick Start on Google Cloud with AWS Services](https://hubs.mozilla.com/labs/community-edition-case-study-quick-start-on-gcp-w-aws-services/)
