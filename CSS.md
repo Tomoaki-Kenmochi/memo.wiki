@@ -3,3 +3,6 @@
 
 * 見出し
 - [ ] チェックリスト 
+
+## 色
+- [background-blend-modeの指定方法](https://web-designer.cman.jp/css_ref/abc_list/background-blend-mode/)
