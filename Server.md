@@ -6,3 +6,4 @@
 
 ## mail
 - [海外からメールが送信できない場合の対応について](https://www.cooandbee.co.jp/post-905/)
+- [DMARC を使う](https://www.naritai.jp/guidance_record.html)
