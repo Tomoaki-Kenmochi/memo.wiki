@@ -20,9 +20,24 @@
 - [Docker + Rails + Webpacker + Spectre.css](https://l-chika.hatenablog.com/entry/2017/12/16/123005)
 - [Webpacker使うなら最低限これだけは知っておいてほしいこと](https://qiita.com/chimame/items/8d3d6f4afea675cffa7d)
 - [既存のrails6アプリをDocker,webpackerの組み合わせで使いたい](https://teratail.com/questions/227069)
+- [Rails6×Dockerで再ビルド時にwebpackerがうまく機能しない時の対処](https://zenn.dev/atushi/scraps/7aeceb36062aba)
+- [Webpackerでerror Command "webpack-dev-server" not foundになる](https://qiita.com/Sicut_study/items/5979118370d0cfd835e7)
+- [Rails 'error Command "webpack" not found.'について](https://qiita.com/ahuiru/items/062bbc1b351819a3eeb8)
+- [Rails6 開発時につまづきそうな webpacker, yarn 関係のエラーと解決方法](https://qiita.com/NaokiIshimura/items/8203f74f8dfd5f6b87a0)
+- [【Rails】Webpackerの基本情報と実装方法](https://autovice.jp/articles/144)
+- [【Dockerfile全解説】Rails本番環境のための一番シンプルなDockerイメージを作る](https://qiita.com/notozeki/items/ac1bf72cf44b7ed6a6ad)
+- [【Rails】webpackerの構成を✅](https://subaru-hello.hateblo.jp/entry/2021/12/24/144211)
+- [CSSファイルが読み込めない原因。パスにあります。（Refused to apply style from 'https~' because its MIME type~）](https://qiita.com/baby-0105/items/0356b0af4ab4585d86c4)
+- [DevServer](https://webpack.js.org/configuration/dev-server/)
+
+## Sample
+- [docs/docker.md][https://github.com/rails/webpacker/blob/5-x-stable/docs/docker.md]
+- [lib/install/config/webpacker.yml](https://github.com/rails/webpacker/blob/master/lib/install/config/webpacker.yml)
+- [rails_bootstrap_template](https://github.com/rhistoba/rails_bootstrap_template)
 
 ### 変更点
 - [Rails: Webpacker 5.1.0でcheck_yarn_integrityオプションが廃止された](https://techracho.bpsinc.jp/hachi8833/2020_05_07/91484)
+- [Rails 6: Docker dev環境のconfig.hostsとwhitelisted_ipsについて](https://techracho.bpsinc.jp/hachi8833/2020_03_06/88256)
 - []
 
 ## method
