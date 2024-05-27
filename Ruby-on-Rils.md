@@ -35,7 +35,7 @@
 - [Webpacker関連記事 - TechRacho](https://techracho.bpsinc.jp/tag/webpacker)
 
 ## Sample
-- [docs/docker.md][https://github.com/rails/webpacker/blob/5-x-stable/docs/docker.md]
+- [docs/docker.md](https://github.com/rails/webpacker/blob/5-x-stable/docs/docker.md)
 - [lib/install/config/webpacker.yml](https://github.com/rails/webpacker/blob/master/lib/install/config/webpacker.yml)
 - [rails_bootstrap_template](https://github.com/rhistoba/rails_bootstrap_template)
 
