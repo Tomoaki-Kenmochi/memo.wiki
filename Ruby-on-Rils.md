@@ -29,6 +29,10 @@
 - [【Rails】webpackerの構成を✅](https://subaru-hello.hateblo.jp/entry/2021/12/24/144211)
 - [CSSファイルが読み込めない原因。パスにあります。（Refused to apply style from 'https~' because its MIME type~）](https://qiita.com/baby-0105/items/0356b0af4ab4585d86c4)
 - [DevServer](https://webpack.js.org/configuration/dev-server/)
+- [DockerでRailsの環境構築](https://qiita.com/youichiro/items/49df5e3686fc7edf2321)
+- [RailsのDocker化しよう！](https://zenn.dev/isawa/articles/f7c7894112dca6)
+- [RubyのENV.fetch()で空文字列の時もデフォルト値を使うようにする](https://mrk21.hatenablog.com/entry/2024/03/09/190844)
+- [Webpacker関連記事 - TechRacho](https://techracho.bpsinc.jp/tag/webpacker)
 
 ## Sample
 - [docs/docker.md][https://github.com/rails/webpacker/blob/5-x-stable/docs/docker.md]
