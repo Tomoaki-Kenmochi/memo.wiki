@@ -42,7 +42,6 @@
 ### 変更点
 - [Rails: Webpacker 5.1.0でcheck_yarn_integrityオプションが廃止された](https://techracho.bpsinc.jp/hachi8833/2020_05_07/91484)
 - [Rails 6: Docker dev環境のconfig.hostsとwhitelisted_ipsについて](https://techracho.bpsinc.jp/hachi8833/2020_03_06/88256)
-- []
 
 ## method
 - [Rails: Active Record関連付けのループではeachよりfind_eachを検討しよう（翻訳）](https://techracho.bpsinc.jp/hachi8833/2023_04_11/129118)
