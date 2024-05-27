@@ -10,7 +10,16 @@
 - [Rails6の開発環境をDockerで構築しようとしたらドハマりした件](https://qiita.com/masarusan24/items/a1ad7b982402b33189b7)
 - [DockerでRailsの環境構築を一つ一つ丁寧に読み解きながらやってみた（docker-compose.yml編）](https://qiita.com/sazumy/items/95db52613f9b27bb03d2)
 - [dockerでrailsを動かすときの構成はどうするべきか](https://k-shogo.github.io/article/2014/07/08/rails-in-docker/)
-- 
+- [DockerにWebpacker環境構築(jquery, Bootstrap5, Vue) (CI/CDまでの道②)](https://zenn.dev/jinwatanabe/articles/063c0589987652437025)
+- [Docker(Docker compose)でRails6.1 + Webpacker + MySQL構成の環境構築をする](https://zenn.dev/ryouzi/articles/de6000058a65fc)
+- [Docker上のRailsアプリにWebpackerを導入してみる](https://qiita.com/wancoro/items/9175a6fdcbab17840d2a)
+- [【Rails6】Docker + Rails + MariaDB のローカル環境でアプリ開発を始めよう【おとなもこどもも、おねーさんも】](https://qiita.com/masarashi/items/61c5d9c63e9588b948f0)
+- [【Rails6】Docker環境でWebpackerのコンパイルが遅い【対策】](https://qiita.com/masarashi/items/6b437596c81a2c6347a4)
+- [Rails で JS を Webpacker 管理にしたら、 data-confirm が動かなくなった](https://qiita.com/mokuo/items/a50a27a83c3328c116a7)
+- [Rails(Docker)でwebpackがインストールできない](https://qiita.com/shunichi_com/items/6a1980f0cdf431c0abba)
+- [Docker + Rails + Webpacker + Spectre.css](https://l-chika.hatenablog.com/entry/2017/12/16/123005)
+- [Webpacker使うなら最低限これだけは知っておいてほしいこと](https://qiita.com/chimame/items/8d3d6f4afea675cffa7d)
+- [既存のrails6アプリをDocker,webpackerの組み合わせで使いたい](https://teratail.com/questions/227069)
 
 ### 変更点
 - [Rails: Webpacker 5.1.0でcheck_yarn_integrityオプションが廃止された](https://techracho.bpsinc.jp/hachi8833/2020_05_07/91484)
