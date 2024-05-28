@@ -45,7 +45,7 @@
 
 ## Sidekick & Redis
 - [Docker で Redis + Sidekiq を実装する](https://shohheyhey.com/docker-redis-sidekiq/)
-- [sidekiqをDockerで使ってみる(https://indent-box.com/archives/160)
+- [sidekiqをDockerで使ってみる](https://indent-box.com/archives/160)
 - [【Rails】Sidekiq でスケジューリングされた非同期処理を実行する](https://www.cyberowl.co.jp/blog/technology/3589)
 - [Sidekiq on Dockerサンプル](https://blog.u6k.me/2018/04/29/sample-sidekiq.html)
 - [コンテナ起動時、error while creating mount source path '/host_mnt/Users/~': mkdir /host_mnt/Users/~: file exists になったときの対処法](https://qiita.com/sho-hata/items/579ab597e4015b9f19fe)
