@@ -43,6 +43,13 @@
 - [lib/install/config/webpacker.yml](https://github.com/rails/webpacker/blob/master/lib/install/config/webpacker.yml)
 - [rails_bootstrap_template](https://github.com/rhistoba/rails_bootstrap_template)
 
+## Docker
+- [npm ERR! missing script: start error with Docker](https://stackoverflow.com/questions/45001168/npm-err-missing-script-start-error-with-docker)
+- [Run bower from root user, it's possible? How?](https://stackoverflow.com/questions/25672924/run-bower-from-root-user-its-possible-how)
+- [Dockerで安全にnode.jsウェブアプリをコンテナ化する](https://qiita.com/popmac/items/1c49baccd5767402fc62)
+- [Bower](https://bower.io/)
+- [dockerでRails5+postgres+redisの開発環境を丁寧に構築してみた](https://qiita.com/pokohide/items/7397b92a188da841b435)
+
 ## Sidekick & Redis
 - [Docker で Redis + Sidekiq を実装する](https://shohheyhey.com/docker-redis-sidekiq/)
 - [sidekiqをDockerで使ってみる](https://indent-box.com/archives/160)
