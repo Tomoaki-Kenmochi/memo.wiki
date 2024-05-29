@@ -51,8 +51,7 @@
 - [Dockerで安全にnode.jsウェブアプリをコンテナ化する](https://qiita.com/popmac/items/1c49baccd5767402fc62)
 - [Bower](https://bower.io/)
 - [dockerでRails5+postgres+redisの開発環境を丁寧に構築してみた](https://qiita.com/pokohide/items/7397b92a188da841b435)
-- []()
-- []()
+- [Dockerで快適なRails開発環境を手に入れるためにやった6つのこと](https://qiita.com/wakaba260/items/0a00c6c3aa7183a1cb99)
 - []()
 - []()
 - []()
@@ -74,6 +73,7 @@
 - [【Rails】Sidekiq でスケジューリングされた非同期処理を実行する](https://www.cyberowl.co.jp/blog/technology/3589)
 - [Sidekiq on Dockerサンプル](https://blog.u6k.me/2018/04/29/sample-sidekiq.html)
 - [コンテナ起動時、error while creating mount source path '/host_mnt/Users/~': mkdir /host_mnt/Users/~: file exists になったときの対処法](https://qiita.com/sho-hata/items/579ab597e4015b9f19fe)
+- [Sidekiqの導入からECSデプロイまで](https://zenn.dev/kos31de/articles/3f3dd49fa22d99)
 
 ## DB
 - [PostgreSQLのインストールからRailsでのDB変更まで](https://qiita.com/krtsato/items/4565051608a63f11b316)
