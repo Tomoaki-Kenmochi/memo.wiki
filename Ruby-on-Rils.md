@@ -1,3 +1,5 @@
+- []()
+
 ## Webpaker & Sproket(AssetPipeline) with Docker
 - [Rails5.1.3 + Webpacker 3.1でsassとjsの管理をSprocketsからWebpackerに移行する](https://qiita.com/daichirata/items/c6f348f37e100e022bf2)
 - [Rails アプリのアセットを Webpacker で管理する](https://engineering.mobalab.net/2018/05/05/manage-assets-in-rails-using-webpacker/)
@@ -49,11 +51,22 @@
 - [Dockerで安全にnode.jsウェブアプリをコンテナ化する](https://qiita.com/popmac/items/1c49baccd5767402fc62)
 - [Bower](https://bower.io/)
 - [dockerでRails5+postgres+redisの開発環境を丁寧に構築してみた](https://qiita.com/pokohide/items/7397b92a188da841b435)
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
+- []()
 
 ## Bower
 - [[ruby][rails] rails と bower を組み合わせて assets を良い感じに使う術](https://www.hsbt.org/diary/20140617.html)
 - [Bower with Rails](https://willschenk.com/labnotes/2015/bower-with-rails/)
 - [RailsプロジェクトにBowerを導入してHerokuへデプロイする](https://blog.qnyp.com/2013/05/30/say-hello-to-bower/)
+- [RailsでBower](https://r7kamura.com/articles/2014-11-27-q)
 
 ## Sidekick & Redis
 - [Docker で Redis + Sidekiq を実装する](https://shohheyhey.com/docker-redis-sidekiq/)
