@@ -61,6 +61,8 @@
 - [Docker on Mac な Rails 環境を10倍速くする](https://zenn.dev/aldagram_tech/articles/110bc79925d41b)
 - [開発しやすいRails on Docker環境の作り方](https://qiita.com/masanarih0ri/items/92f60b37404de3e82c0d)
 - [Dockerでnodeをバージョン指定してインストールする](https://qiita.com/aberyotaro/items/0ec54b927d88ae6434f4)
+- [Docker CMDとENTRYPOINTの使い方](https://www.grandream.jp/blog/docker-cmd-entrypoint)
+- [【開発環境にDocker】Capistrano導入方法](https://qiita.com/k-mashi/items/6d4dab0698bcc0178e46)
 
 ## Bower
 - [[ruby][rails] rails と bower を組み合わせて assets を良い感じに使う術](https://www.hsbt.org/diary/20140617.html)
