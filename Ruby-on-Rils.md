@@ -50,6 +50,11 @@
 - [Bower](https://bower.io/)
 - [dockerでRails5+postgres+redisの開発環境を丁寧に構築してみた](https://qiita.com/pokohide/items/7397b92a188da841b435)
 
+## Bower
+- [[ruby][rails] rails と bower を組み合わせて assets を良い感じに使う術](https://www.hsbt.org/diary/20140617.html)
+- [Bower with Rails](https://willschenk.com/labnotes/2015/bower-with-rails/)
+- [RailsプロジェクトにBowerを導入してHerokuへデプロイする](https://blog.qnyp.com/2013/05/30/say-hello-to-bower/)
+
 ## Sidekick & Redis
 - [Docker で Redis + Sidekiq を実装する](https://shohheyhey.com/docker-redis-sidekiq/)
 - [sidekiqをDockerで使ってみる](https://indent-box.com/archives/160)
