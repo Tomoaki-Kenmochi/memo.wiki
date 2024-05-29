@@ -60,6 +60,7 @@
 - [RailsアプリをDockerで動かすときのDockerfile](https://oknm.jp/posts/0937c4ee37bc8a03301a09084a268ceed824b0be)
 - [Docker on Mac な Rails 環境を10倍速くする](https://zenn.dev/aldagram_tech/articles/110bc79925d41b)
 - [開発しやすいRails on Docker環境の作り方](https://qiita.com/masanarih0ri/items/92f60b37404de3e82c0d)
+- [Dockerでnodeをバージョン指定してインストールする](https://qiita.com/aberyotaro/items/0ec54b927d88ae6434f4)
 
 ## Bower
 - [[ruby][rails] rails と bower を組み合わせて assets を良い感じに使う術](https://www.hsbt.org/diary/20140617.html)
@@ -82,6 +83,10 @@
 - [Rails: Active Record関連付けのループではeachよりfind_eachを検討しよう（翻訳）](https://techracho.bpsinc.jp/hachi8833/2023_04_11/129118)
 - [【rails】　each_with_index、each.with_indexの違いと使い方](https://qiita.com/gogotakataka1234/items/aeec8e301426282284ec)
 - [Rubyの繰り返し処理まとめ（+ Rails）](https://qiita.com/royal_straight_flush/items/ad388cb70a0724a0e997)
+
+## bundler
+- [bundle updateまとめ](https://qiita.com/masanarih0ri/items/92f60b37404de3e82c0d)
+- [Bundlerで並列処理？？bundle installを爆速で処理する方法。](https://qiita.com/camelmasa/items/5ca27ab398f105f86c76)
 
 ## migration
 - [運用中のRuby on Railsアプリで安全にカラムを削除する](https://zenn.dev/yosipy/articles/3074a255be2c5e)
