@@ -35,6 +35,19 @@
 - [RailsのDocker化しよう！](https://zenn.dev/isawa/articles/f7c7894112dca6)
 - [RubyのENV.fetch()で空文字列の時もデフォルト値を使うようにする](https://mrk21.hatenablog.com/entry/2024/03/09/190844)
 - [Webpacker関連記事 - TechRacho](https://techracho.bpsinc.jp/tag/webpacker)
+- [bin/rails webpacker](https://linyclar.github.io/rails_memos/commands/webpacker/)
+- [ActionView::Template::Error: Webpacker can't find application in /app/public/packs/manifest.json](https://github.com/rails/webpacker/issues/2478)
+- [Rails: Webpacker 4.2 can't find application in /app/public/packs/manifest.json heroku](https://stackoverflow.com/questions/59161189/rails-webpacker-4-2-cant-find-application-in-app-public-packs-manifest-json-h)
+- [https://stackoverflow.com/questions/59161189/rails-webpacker-4-2-cant-find-application-in-app-public-packs-manifest-json-h](https://stackoverflow.com/questions/40574159/refused-to-execute-script-strict-mime-type-checking-is-enabled)
+- [Webpacker in production (Webpacker can't find application in...)](https://github.com/rails/webpacker/issues/2071)
+- [http://localhost:3000/packs/js/application-ad5785fe174683ac446c.js net::ERR_ABORTED 404 (Not Found)を解決させたい](https://github.com/subaru-hello/Zeroken/issues/101)
+- [App cannot serve pack files in production](https://github.com/rails/webpacker/issues/1249)
+- [Webpacker is not creating manifest.json (Docker)](https://github.com/rails/webpacker/issues/2989)
+- [Webpacker::Manifest::MissingEntryError](https://qiita.com/ashketcham/items/48d64e960d436f8b6f78)
+- [How to docker-compose for Rails development: Don't bundle install in Dockerfile](https://anonoz.github.io/tech/2021/01/10/rails-docker-compose-yml.html)
+- [公式のRubyのDockerイメージのbundlerの挙動](https://blog.freedom-man.com/ruby-docker-bundler)
+- [docker-compose upするだけでDB作成とマイグレーションもしたい！](https://qiita.com/aiiro_engineer/items/5c6158748353d4c66095)
+- [Rails Asset Pipeline compilation and Docker](https://blog.eq8.eu/article/rails-assets-pipeline-and-docker.html)
 
 ### Modify
 - [Rails: Webpacker 5.1.0でcheck_yarn_integrityオプションが廃止された](https://techracho.bpsinc.jp/hachi8833/2020_05_07/91484)
@@ -63,6 +76,18 @@
 - [Dockerでnodeをバージョン指定してインストールする](https://qiita.com/aberyotaro/items/0ec54b927d88ae6434f4)
 - [Docker CMDとENTRYPOINTの使い方](https://www.grandream.jp/blog/docker-cmd-entrypoint)
 - [【開発環境にDocker】Capistrano導入方法](https://qiita.com/k-mashi/items/6d4dab0698bcc0178e46)
+- [dockerでrails5環境構築](https://qiita.com/pocari/items/456052a291381895f8b3#%E3%83%AA%E3%83%AD%E3%83%BC%E3%83%89%E3%81%95%E3%82%8C%E3%81%AA%E3%81%84%E5%95%8F%E9%A1%8C)
+- [Docker + Rails で開発していてソースコードが即時反映されない時のたったひとつのcoolな答え](https://zenn.dev/junki555/articles/7e98b108148ad4)
+- [Docker Composeのvolumesを使ってもっと効率的に](https://qiita.com/tanaken0515/items/a564d2c46b2942b83ebb)
+- [docker-compose.ymlの書き方について解説してみた](https://qiita.com/yuta-ushijima/items/d3d98177e1b28f736f04)
+- [Nginx+Rails6.0+MySQL8.0+Adminer：docker-compose で rails new](https://zenn.dev/junki555/articles/13da16e4f10c9dee2bb9)
+- [Ruby on Railsの開発環境をDockerで構築する方法(Rails 5.x)](https://zenn.dev/tmasuyama1114/articles/rails-docker-5x-how-to)
+- [丁寧すぎるDocker-composeによるrails5 + MySQL on Dockerの環境構築(Docker for Mac)](https://qiita.com/azul915/items/5b7063cbc80192343fc0)
+- [Undefined volume with Docker Compose](https://stackoverflow.com/questions/69867166/undefined-volume-with-docker-compose)
+- [Docker Compose で Volumes をつかう](https://32imuf.com/docker/use-volumes-with-docker-compose/)
+- [Dockerfile for Rails6のベストプラクティスを解説](https://qiita.com/k_kind/items/836bc7ba2e33dc2ed3e7)
+- [RailsプロジェクトをDockerで環境構築する](https://zenn.dev/kondo/scraps/0eedaea84a5401)
+- [【保存版】DockerでRailsを立ち上げてみよう](https://note.com/standenglish/n/nb6f00546b7fe)
 
 ## Bower
 - [[ruby][rails] rails と bower を組み合わせて assets を良い感じに使う術](https://www.hsbt.org/diary/20140617.html)
@@ -77,6 +102,7 @@
 - [Sidekiq on Dockerサンプル](https://blog.u6k.me/2018/04/29/sample-sidekiq.html)
 - [コンテナ起動時、error while creating mount source path '/host_mnt/Users/~': mkdir /host_mnt/Users/~: file exists になったときの対処法](https://qiita.com/sho-hata/items/579ab597e4015b9f19fe)
 - [Sidekiqの導入からECSデプロイまで](https://zenn.dev/kos31de/articles/3f3dd49fa22d99)
+- [dockerで立ち上げたRailsのキャッシュストアをRedisに設定する](https://qiita.com/kumashun/items/3f9a54c18b2845dc7e73)
 
 ## DB
 - [PostgreSQLのインストールからRailsでのDB変更まで](https://qiita.com/krtsato/items/4565051608a63f11b316)
