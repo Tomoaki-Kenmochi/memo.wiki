@@ -59,17 +59,13 @@
 - [VS CodeでDocker開発コンテナを便利に使おう](https://qiita.com/Yuki_Oshima/items/d3b52c553387685460b0)
 - [コンテナってなんだろう― 「コンテナ」の概要を知る](https://thinkit.co.jp/article/17301)
 - [Amazon ECS で使用するコンテナイメージの作成　](https://docs.aws.amazon.com/ja_jp/AmazonECS/latest/developerguide/create-container-image.html)
-- [Linux研修【ハンズオン】コンテナを体験してみよう！／仮想マシン・コンテナの概念と利用](https://linuc.org/docs/seminar/20210326_linuc1.pdf)
 - [教材紹介：イラストでわかるDockerとKubernetes](https://linuc.spa-miz.com/2021/01/06/9784297118372/)
 - [ローカルループバックアドレス「127.0.0.1」「::1」「localhost」とは？](https://atmarkit.itmedia.co.jp/ait/articles/0610/14/news021.html)
 - [Docker を使って隔離 network を利用する](https://blog.jp.square-enix.com/iteng-blog/posts/00076-docker-internal-network/)
-- [Dockerを利用した開発環境の構築方法を学ぼう！](https://www.techpit.jp/courses/31/curriculums/32/sections/276/parts/933)
 - [Docker ハンズオン - 基本コマンド編](https://qiita.com/hihihiroro/items/6dda871dc2566801a6da)
 - [【入門】Dockerイメージ（images）の仕組みとコマンド一覧まとめ](https://www.kagoya.jp/howto/cloud/container/dockerimage/)
 - [【入門】よく使う「Docker コマンド」一覧まとめ](https://www.kagoya.jp/howto/cloud/container/dockercommand/)
 - [【習得必須】知っておきたいDockerコマンド20選](https://kinsta.com/jp/blog/docker-commands/)
-- [【触って理解！】Docker入門 - 初心者に向けて使い方や基本コマンドを解説](https://x-tech.pasona.co.jp/media/detail.html?p=2675)
-- [【超簡単】解説!!「Docker」【3分で学ぶ/Docker基本操作】](https://medical-science-labo.jp/docker-basic-01/)
 - [【Rails6】Dockerを用いたRails6の開発環境構築【コピペでOK】](https://blog.to-ko-s.com/rails-environment-from-docker/)
 - [Docker push での事故を防ぎたい](https://blog.jp.square-enix.com/iteng-blog/posts/00005-docker-push-accident/)
 - [独自のレジストリを使用する方法](https://www.docker.com/ja-jp/blog/how-to-use-your-own-registry/)
@@ -107,6 +103,10 @@
 ## 教材
 - [AWSでDockerコンテナサービスを学ぼう](https://terakoya.sejuku.net/programs/69/overview)
 - [Docker入門](https://dotinstall.com/lessons/basic_docker)
+- [【超簡単】解説!!「Docker」【3分で学ぶ/Docker基本操作】](https://medical-science-labo.jp/docker-basic-01/)
+- [【触って理解！】Docker入門 - 初心者に向けて使い方や基本コマンドを解説](https://x-tech.pasona.co.jp/media/detail.html?p=2675)
+- [Dockerを利用した開発環境の構築方法を学ぼう！](https://www.techpit.jp/courses/31/curriculums/32/sections/276/parts/933)
+- [Linux研修【ハンズオン】コンテナを体験してみよう！／仮想マシン・コンテナの概念と利用](https://linuc.org/docs/seminar/20210326_linuc1.pdf)
 
 ## Webpaker & Sproket(AssetPipeline) with Docker
 - [Rails5.1.3 + Webpacker 3.1でsassとjsの管理をSprocketsからWebpackerに移行する](https://qiita.com/daichirata/items/c6f348f37e100e022bf2)
