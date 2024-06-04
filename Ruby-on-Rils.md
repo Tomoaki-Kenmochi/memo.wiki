@@ -96,7 +96,7 @@
 - [Docker のインストール](https://www.ibm.com/docs/ja/openpages/9.0.0?topic=docker-installing)
 - [DevKinstaのダウンロード](https://kinsta.com/jp/docs/devkinsta/devkinsta-getting-started/installation/#devkinsta%E3%81%AE%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)
 - [APT と APT-GET にはどのような違いがありますか?](https://aws.amazon.com/jp/compare/the-difference-between-apt-and-apt-get/)
-- []()
+- [Dockerイメージサイズを劇的に削減する方法【Rails7】](https://qiita.com/maabow/items/b12aefa9fc19b065f1d9)
 - []()
 - []()
 
